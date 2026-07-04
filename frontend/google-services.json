@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "782932788754",
+    "project_id": "instantwork-500918",
+    "storage_bucket": "instantwork-500918.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:782932788754:android:6d4c0e0e3c42cc79727acb",
+        "android_client_info": {
+          "package_name": "Instantwork.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8WsXn2JYQWF2KibTGYdpaCro7leeuzBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
